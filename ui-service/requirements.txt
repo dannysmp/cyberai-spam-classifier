@@ -1,0 +1,33 @@
+# ============================================================================
+# UI Service - Requirements File
+# ============================================================================
+# This file declares the Python dependencies required to run the UI Service.
+#
+# Conventions
+# -----------
+# - Versions are pinned (==) for reproducibility across environments.
+# - Comments explain the role of each dependency in the stack.
+# - Keep the list minimal to reduce image size and surface area.
+#
+# Usage
+# -----
+# Install dependencies into a virtual environment:
+#     python -m venv .venv
+#     source .venv/bin/activate   # On Windows: .venv\Scripts\activate
+#     pip install -r requirements.txt
+#
+# To update all dependencies in a controlled manner:
+#     pip install --upgrade -r requirements.txt
+# ============================================================================
+
+# --------------------------------------------------------------------------
+# Core dependencies
+# --------------------------------------------------------------------------
+httpx==0.27.2                   # HTTP client used for external service communication
+streamlit==1.39.0               # Framework for building interactive web apps
+python-dotenv==1.0.1            # Load environment variables from .env if present
+
+# --------------------------------------------------------------------------
+# Testing
+# --------------------------------------------------------------------------
+pytest==8.3.3                    # Unit testing framework for integration and UI checks
